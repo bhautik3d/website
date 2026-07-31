@@ -469,6 +469,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   background: linear-gradient(140deg, var(--accent-line), transparent 40%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor; mask-composite: exclude;
+  pointer-events: none;
 }
 .hydrogen__lede { margin: 1.2rem auto 0; max-width: 60ch; color: var(--text-soft); font-size: clamp(1rem, 1.6vw, 1.15rem); }
 .hydrogen__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 2.5rem 0; }
@@ -477,11 +478,44 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .hstat__label { display: block; margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-soft); }
 
 /* =========================================================
+   WHY NOW — Cost of Inaction
+   ========================================================= */
+.whynow { text-align: center; }
+.whynow__inner {
+  position: relative; max-width: 940px; margin: 0 auto;
+  padding: clamp(2.5rem, 5vw, 4rem); border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, var(--accent-soft), var(--surface) 50%, var(--bg-2));
+  border: 1px solid var(--accent-line);
+  overflow: hidden;
+}
+.whynow__inner::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px;
+  background: linear-gradient(140deg, var(--accent-line), transparent 40%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  pointer-events: none;
+}
+.whynow__inner .section__title { margin-top: 0.5rem; }
+.whynow__lede { margin: 1.2rem auto 0; max-width: 62ch; color: var(--text-soft); font-size: clamp(1rem, 1.6vw, 1.15rem); }
+.whynow__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin: 2.5rem 0; text-align: left; }
+.cost-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.6rem 1.5rem; transition: transform 0.3s var(--ease), border-color 0.3s, box-shadow 0.3s;
+}
+.cost-card:hover { transform: translateY(-6px); border-color: var(--accent-line); box-shadow: var(--shadow-md); }
+.cost-card h3 { font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 0.5rem; }
+.cost-card p { color: var(--text-soft); font-size: 0.93rem; line-height: 1.55; }
+.whynow__offer { font-size: 1.05rem; line-height: 1.7; max-width: 58ch; margin: 0 auto; }
+.whynow__offer strong { color: var(--accent); }
+.whynow__cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; margin-top: 2rem; }
+.whynow__cta .btn { padding: 14px 28px; font-size: 1rem; }
+
+/* =========================================================
    SERVICES / ENGINEERING SHOWCASE
    ========================================================= */
 .services__showcase { margin-top: 1rem; }
 .services__figure--story { margin-bottom: 1.3rem; }
-.services__figure--story img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); }
+.services__figure.services__figure--story img { width: 100%; height: auto; aspect-ratio: auto; object-fit: fill; border-radius: var(--radius); border: 1px solid var(--border); }
 .services__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
 .services__figure { margin: 0; }
 .services__figure img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--border); transition: transform 0.4s var(--ease), box-shadow 0.4s; }
@@ -659,6 +693,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .nav__links.is-open .nav__link { padding: 0.8rem 1rem; }
   .nav__links.is-open .nav__link--cta { text-align: center; margin-top: 0.4rem; }
   .hydrogen__stats { grid-template-columns: 1fr; }
+  .whynow__grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .product-grid { grid-template-columns: 1fr; }

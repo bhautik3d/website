@@ -13,9 +13,10 @@ reality — faster, leaner, smarter."*
 - **Hero** — animated stat counters, gradient headline, background product render
 - **About** — mission, focus areas, partner logos (DIMEX Green, Applied Aero-Labs, Huezone Solutions)
 - **Capabilities** — three pillars: Products & Platforms, Engineering Services, SkillBridge Academy
-- **Products** — HA-LE Heavy-Lift VTOL Drones, H2Fit, On-Road Mobility, Type 3/4 Tanks, H2/Diesel IC Engines
+- **Products** — HA-LE Heavy-Lift VTOL Drones, H2Fit, On-Road Mobility, Type 3/4 Tanks, H2/Diesel IC Engines — framed as "Proof of Work" for our product design & development expertise
 - **Hydrogen** — "Our Bet on Hydrogen" stat block
 - **Services** — structural optimization / CAD / CFD showcase gallery
+- **Why Now** — "Cost of Inaction" urgency section: free 30-min feasibility review, WhatsApp / phone / email CTAs
 - **Insights** — curated LinkedIn posts with links
 - **SkillBridge** — training tracks (Simulation, Design, Testing, Soft Skills)
 - **Approach** — Dream → Design → Test → Deploy
