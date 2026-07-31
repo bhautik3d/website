@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ignition" class="theme-light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhautik 3D Innovations — Sustainable mobility engineering. Heavy-lift H2-VTOL drones, hydrogen retrofit kits, H2/Diesel blended IC engines, Type 3 & 4 hydrogen tanks, and CAD/CAE/CFD engineering services." />
+  <meta name="keywords" content="hydrogen, drones, H2-VTOL, heavy lift drones, H2Fit, hydrogen retrofit, Type 3 tank, Type 4 tank, CAD, CAE, CFD, sustainable mobility, Chennai" />
+  <meta name="author" content="Bhautik 3D Innovations" />
+  <meta property="og:title" content="Bhautik 3D Innovations — Dream. Design. Deploy." />
+  <meta property="og:description" content="Turning concepts into manufacturable reality — faster, leaner, smarter. Heavy-lift H2-VTOL drones, hydrogen retrofit kits, and sustainable mobility engineering." />
+  <meta property="og:type" content="website" />
+  <title>Bhautik 3D Innovations — Dream. Design. Deploy.</title>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    (function(){var r;try{r=localStorage.getItem('b3d-theme')}catch(e){}var p='ignition',m='light';if(r){try{var d=JSON.parse(r);if(d&&d.p)p=d.p;if(d&&d.m)m=d.m}catch(e){}}var $=document.documentElement;$.setAttribute('data-theme',p);$.classList.add(m==='dark'?'theme-dark':'theme-light');try{localStorage.setItem('b3d-theme',JSON.stringify({p:p,m:m}))}catch(e){}})();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="brand" aria-label="Bhautik 3D Innovations home">
+        <img src="assets/logo.png" alt="Bhautik 3D Innovations logo" class="brand__logo" width="120" height="58" />
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#capabilities" class="nav__link">Capabilities</a>
+        <a href="#products" class="nav__link">Products</a>
+        <a href="#hydrogen" class="nav__link">Hydrogen</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#insights" class="nav__link">Insights</a>
+        <a href="#approach" class="nav__link">Approach</a>
+        <a href="#team" class="nav__link">Team</a>
+        <a href="#contact" class="nav__link nav__link--cta">Start a Conversation</a>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="theme-picker">
+          <button class="theme-picker__trigger" id="themePickerTrigger" aria-label="Choose theme" aria-expanded="false" aria-haspopup="true">
+            <span class="theme-picker__swatch"></span>
+            <svg class="theme-picker__chevron" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 96l80 80 80-80"/></svg>
+          </button>
+          <div class="theme-picker__dropdown" id="themePickerDropdown" role="listbox" aria-label="Select theme">
+            <button class="theme-option" data-theme="ignition" role="option" aria-selected="true"><span class="theme-option__dot" style="--dot:#ed7d31"></span><span class="theme-option__label">Ignition</span><svg class="theme-option__check" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 128l56 56 104-104"/></svg></button>
+            <button class="theme-option" data-theme="hydrogen" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#22d3ee"></span><span class="theme-option__label">Hydrogen</span><svg class="theme-option__check" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 128l56 56 104-104"/></svg></button>
+            <button class="theme-option" data-theme="eco" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#22c55e"></span><span class="theme-option__label">Eco</span><svg class="theme-option__check" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 128l56 56 104-104"/></svg></button>
+            <div class="theme-picker__divider"></div>
+            <div class="theme-picker__mode">
+              <span>Dark mode</span>
+              <button class="theme-picker__toggle" id="themeModeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+                <span class="theme-picker__toggle-knob"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"><path d="M40 128h176M40 64h176M40 192h176"/></g></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+        <div class="hero__grid"></div>
+        <div class="hero__imgwrap">
+          <img src="assets/hero.jpg" alt="" class="hero__img" />
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <a class="eyebrow reveal" href="#about">
+          <span class="eyebrow__dot"></span> Dream &middot; Design &middot; Deploy
+        </a>
+
+        <h1 class="hero__title reveal">
+          Turning concepts into <span class="grad-text">manufacturable reality</span> &mdash; faster, leaner, smarter.
+        </h1>
+
+        <p class="hero__lede reveal">
+          Bhautik 3D Innovations is an India-based engineering company building the future of
+          <strong>sustainable mobility</strong> &mdash; from <strong>heavy-lift H2-VTOL drones</strong> and
+          <strong>hydrogen retrofit kits</strong> to <strong>H2/Diesel blended IC engines</strong>,
+          Type 3 &amp; Type 4 hydrogen tanks, and world-class CAD / CAE / CFD engineering services.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#products" class="btn btn--primary">
+            <svg viewBox="0 0 256 256" aria-hidden="true" style="width:0.85em;height:0.85em"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M216 128A88 88 0 0 1 72 200M40 128a88 88 0 0 1 144-72m0 0V88m0-32h-32"/></svg>
+            Explore our products
+          </a>
+          <a href="#capabilities" class="btn btn--ghost">See how we work</a>
+        </div>
+
+        <ul class="hero__stats reveal" id="heroStats">
+          <li><span class="stat__row"><span class="stat__num" data-count="280">0</span><span class="stat__label sign">kg</span></span><span class="stat__label">max drone payload capacity</span></li>
+          <li><span class="stat__row"><span class="stat__num" data-count="5500">0</span><span class="stat__label sign">m</span></span><span class="stat__label">max operating altitude (AMSL)</span></li>
+          <li><span class="stat__row"><span class="stat__num" data-count="4">0</span><span class="stat__label sign">hr</span></span><span class="stat__label">flight endurance, heavy lift</span></li>
+          <li><span class="stat__row"><span class="stat__num" data-count="85">0</span><span class="stat__label sign">%</span></span><span class="stat__label">of India&rsquo;s crude oil is imported</span></li>
+        </ul>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 96l80 80 80-80"/></svg>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about" id="about">
+      <div class="about__grid">
+        <div class="about__copy reveal">
+          <span class="section__kicker">About Us</span>
+          <h2 class="section__title">Empowering a sustainable future by innovating with purpose.</h2>
+          <p class="section__intro">
+            Our mission is to pioneer innovative technologies and engineering solutions that drive the transition
+            to green mobility &mdash; reducing carbon emissions and promoting a cleaner planet. We are focused on
+            being a bright star in India&rsquo;s journey towards sustainable mobility.
+          </p>
+          <ul class="about__points">
+            <li>Alternate powertrain enablement across industries and platforms</li>
+            <li>Design &amp; development of High Altitude Long Endurance heavy-lift VTOL drones</li>
+            <li>IC engines running on hydrogen and hydrogen blends for mini trucks, generators &amp; tractors</li>
+            <li>Type 3 &amp; Type 4 hydrogen tanks engineered in-house</li>
+          </ul>
+          <div class="about__partners">
+            <span class="about__partners-label">Trusted by &amp; partnered with</span>
+            <div class="about__partner-logos">
+              <span class="partner-chip">DIMEX Green</span>
+              <span class="partner-chip">Applied Aero-Labs</span>
+              <span class="partner-chip">Huezone Solutions</span>
+              <span class="partner-chip">MSME Partners</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__media reveal">
+          <img src="assets/design-1.png" alt="Bhautik 3D product concept render" class="about__img about__img--main" loading="lazy" />
+          <img src="assets/topo-opti.png" alt="Structural topology optimization study" class="about__img about__img--float" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CAPABILITIES (3 Pillars) ===================== -->
+    <section class="section capabilities" id="capabilities">
+      <div class="section__head reveal">
+        <span class="section__kicker">What We Do</span>
+        <h2 class="section__title">Three capabilities. One mission.</h2>
+        <p class="section__intro">
+          We don&rsquo;t believe in silos. Every initiative we run draws from all three &mdash; but each has a natural home.
+        </p>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="pillar-card reveal" data-pillar="product">
+          <div class="pillar-card__icon">
+            <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24Zm0 188a84 84 0 1 1 84-84 84.1 84.1 0 0 1-84 84Zm12-132h-24a12 12 0 0 0-12 12v52a12 12 0 0 0 12 12h24a12 12 0 0 0 12-12v-52a12 12 0 0 0-12-12Zm-12 12v52h-12v-52Z"/></svg>
+          </div>
+          <h3>Products &amp; Platforms</h3>
+          <p>Heavy-lift H2-VTOL drones, hydrogen retrofit kits, H2/Diesel blended IC engines, Type 3 &amp; Type 4 hydrogen tanks, and clean-mobility commercial platforms &mdash; designed, engineered and validated end-to-end in India.</p>
+          <span class="pillar-card__tag">Heavy-Lift Drones</span>
+          <span class="pillar-card__tag">H2Fit Kits</span>
+          <span class="pillar-card__tag">Hydrogen Tanks</span>
+        </article>
+
+        <article class="pillar-card reveal" data-pillar="engineering">
+          <div class="pillar-card__icon">
+            <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M237.7 114.3 141.7 18.3a16 16 0 0 0-22.6 0l-22.7 22.7a16 16 0 0 0 0 22.6l13.4 13.4-34 34-19-19a16 16 0 0 0-22.6 0l-22.6 22.6a16 16 0 0 0 0 22.6l42 42a16 16 0 0 0 22.6 0l22.6-22.6a16 16 0 0 0 0-22.6l-19-19 19-19 34 34a16 16 0 0 0 22.6 0l22.7-22.7a16 16 0 0 0 0-22.6l-13.4-13.4 34-34 13.4 13.4a16 16 0 0 0 22.6 0l22.6-22.6a16 16 0 0 0 0-22.6Z"/></svg>
+          </div>
+          <h3>Engineering Services</h3>
+          <p>Time-bound, quality-driven CAD / CAE / CFD for MSME partners. Product design, development &amp; testing, layout studies and prototyping &mdash; powered by a team that has worked for global and Indian MNCs and world-renowned institutions.</p>
+          <span class="pillar-card__tag">CAD / CAE / CFD</span>
+          <span class="pillar-card__tag">Prototyping</span>
+          <span class="pillar-card__tag">Testing</span>
+        </article>
+
+        <article class="pillar-card reveal" data-pillar="academy">
+          <div class="pillar-card__icon">
+            <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M200 48H136V16a8 8 0 0 0-16 0V48H56A32 32 0 0 0 24 80v112a32 32 0 0 0 32 32h144a32 32 0 0 0 32-32V80a32 32 0 0 0-32-32Zm16 144a16 16 0 0 1-16 16H56a16 16 0 0 1-16-16V80a16 16 0 0 1 16-16h144a16 16 0 0 1 16 16Zm-52-56H92a28 28 0 0 0 0 56h72a28 28 0 0 0 0-56Z"/></svg>
+          </div>
+          <h3>SkillBridge Academy</h3>
+          <p>Industry-grade training that turns talent into engineering excellence &mdash; FEA/CFD simulation with Altair, ANSA, Abaqus &amp; Ansys, CAD with SolidWorks &amp; CATIA, design thinking, and the soft skills that make engineers leaders.</p>
+          <span class="pillar-card__tag">FEA / CFD Tools</span>
+          <span class="pillar-card__tag">CAD Tools</span>
+          <span class="pillar-card__tag">Soft Skills</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTS / INITIATIVES ===================== -->
+    <section class="section products" id="products">
+      <div class="section__head reveal">
+        <span class="section__kicker">Our Products</span>
+        <h2 class="section__title">Each product is a complete engineering model</h2>
+        <p class="section__intro">
+          From heavy-lift drones to hydrogen powertrains &mdash; every platform we build is designed for
+          manufacturability, validated through simulation, and deployed for real-world impact.
+        </p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <img src="assets/ha-le-drone.png" alt="HA-LE heavy lift VTOL drone" loading="lazy" />
+            <span class="product-card__badge">Flagship</span>
+          </div>
+          <div class="product-card__body">
+            <h3>HA-LE Heavy-Lift VTOL Drones</h3>
+            <p>High Altitude Long Endurance heavy-lifters with alternate powertrain, indigenous BMS, and radar / LiDAR / GNSS for BVLOS operations.</p>
+            <ul class="product-card__specs">
+              <li><strong>380 kg</strong> max payload</li>
+              <li><strong>60 km</strong> range at max payload</li>
+              <li><strong>5500 m</strong> operating altitude</li>
+            </ul>
+            <div class="product-card__tags">
+              <span class="pillar-tag pillar-tag--product">Logistics</span>
+              <span class="pillar-tag pillar-tag--engineering">Air Ambulance</span>
+              <span class="pillar-tag pillar-tag--academy">Disaster Relief</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <img src="assets/truck-cfd.png" alt="Bhautik H2Fit hydrogen retrofit kit" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <h3>Bhautik H2Fit</h3>
+            <p>Hydrogen retrofit kits that convert existing IC heavy-duty vehicles, tractors and generators to run on hydrogen &mdash; fuel it differently, drive it the same.</p>
+            <ul class="product-card__specs">
+              <li><strong>Type 3</strong> hydrogen tanks</li>
+              <li><strong>H2+Diesel</strong> dual fuel, H2+CH4 ready</li>
+              <li><strong>Modified ECU</strong> &amp; NOx sensors</li>
+            </ul>
+            <div class="product-card__tags">
+              <span class="pillar-tag pillar-tag--product">Logistics</span>
+              <span class="pillar-tag pillar-tag--academy">Agri</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <img src="assets/suv-concept.png" alt="On-road hydrogen mobility concept" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <h3>On-Road Mobility Solutions</h3>
+            <p>H2ICE-based vehicles are the first natural step towards hydrogen infrastructure &mdash; less expensive than fuel cells, using existing engine infrastructure and expertise.</p>
+            <ul class="product-card__specs">
+              <li><strong>SUVs</strong> &amp; Mini Trucks</li>
+              <li><strong>H2ICE</strong> powertrains</li>
+              <li><strong>Commercial</strong> platforms</li>
+            </ul>
+            <div class="product-card__tags">
+              <span class="pillar-tag pillar-tag--product">Mobility</span>
+              <span class="pillar-tag pillar-tag--engineering">Clean Fuel</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <img src="assets/tank-type3.png" alt="Type 3 hydrogen tank" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <h3>Type 3 &amp; Type 4 Hydrogen Tanks</h3>
+            <p>High-pressure hydrogen storage engineered and validated in-house &mdash; the storage backbone of every platform we build.</p>
+            <ul class="product-card__specs">
+              <li><strong>Type 3</strong> metal-lined composite</li>
+              <li><strong>Type 4</strong> fully composite</li>
+              <li><strong>CFD-validated</strong> fill &amp; thermal performance</li>
+            </ul>
+            <div class="product-card__tags">
+              <span class="pillar-tag pillar-tag--product">Storage</span>
+              <span class="pillar-tag pillar-tag--academy">Infrastructure</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__media">
+            <img src="assets/cfd-tank.png" alt="Hydrogen blended IC engine engineering" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <h3>H2 / Diesel Blended IC Engines</h3>
+            <p>New engine development and conversion kits for the engines in the market &mdash; with H2-diesel sequential injection, turbocharging and ECU control.</p>
+            <ul class="product-card__specs">
+              <li><strong>Generator sets</strong> &amp; gensets</li>
+              <li><strong>Mini trucks</strong> &amp; tractors</li>
+              <li><strong>Fuel-cell</strong> gensets</li>
+            </ul>
+            <div class="product-card__tags">
+              <span class="pillar-tag pillar-tag--engineering">Conversion Kits</span>
+              <span class="pillar-tag pillar-tag--product">New Engines</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== HYDROGEN ===================== -->
+    <section class="section hydrogen" id="hydrogen">
+      <div class="hydrogen__inner reveal">
+        <span class="section__kicker">Our Bet on Hydrogen</span>
+        <h2 class="section__title">India&rsquo;s energy future runs on hydrogen.</h2>
+        <p class="hydrogen__lede">
+          &ldquo;Just change the FUEL and everything else remains the same.&rdquo; &mdash; we&rsquo;re building the
+          powertrains, storage and infrastructure to make clean mobility affordable, scalable and locally serviceable.
+        </p>
+        <div class="hydrogen__stats">
+          <div class="hstat">
+            <span class="hstat__num">85%</span>
+            <span class="hstat__label">of India&rsquo;s crude oil is imported &mdash; a substantial economic burden</span>
+          </div>
+          <div class="hstat">
+            <span class="hstat__num">&darr; $1/kg</span>
+            <span class="hstat__label">green hydrogen cost by 2040, down from $6&ndash;$8/kg today</span>
+          </div>
+          <div class="hstat">
+            <span class="hstat__num">100%</span>
+            <span class="hstat__label">renewable potential ready to power hydrogen production</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--primary">Partner with us on hydrogen &rarr;</a>
+      </div>
+    </section>
+
+    <!-- ===================== ENGINEERING SERVICES ===================== -->
+    <section class="section services" id="services">
+      <div class="section__head reveal">
+        <span class="section__kicker">Engineering Services</span>
+        <h2 class="section__title">Optimized structures. Validated designs. Manufacturable parts.</h2>
+        <p class="section__intro">
+          We help MSMEs go beyond legacy engineering &mdash; with structural optimization, CFD and CAD that cut cost and weight
+          without cutting integrity.
+        </p>
+      </div>
+
+      <div class="services__showcase reveal">
+        <figure class="services__figure services__figure--story">
+          <img src="assets/mount-story.png" alt="Mount optimization storyboard: design volume to optimized part" loading="lazy" />
+          <figcaption>From design volume to optimized part &mdash; structural optimization in action</figcaption>
+        </figure>
+        <div class="services__grid">
+          <figure class="services__figure">
+            <img src="assets/opti-results.png" alt="Topology optimization results" loading="lazy" />
+            <figcaption>Topology optimization results</figcaption>
+          </figure>
+          <figure class="services__figure">
+            <img src="assets/oss-smooth.png" alt="OSs smooth optimized geometry" loading="lazy" />
+            <figcaption>OSS smooth geometry</figcaption>
+          </figure>
+          <figure class="services__figure">
+            <img src="assets/opti-cad.png" alt="Reconstructed CAD model" loading="lazy" />
+            <figcaption>Reconstructed CAD model</figcaption>
+          </figure>
+          <figure class="services__figure">
+            <img src="assets/aerofoil.png" alt="Aerofoil CFD study" loading="lazy" />
+            <figcaption>Aerofoil CFD analysis</figcaption>
+          </figure>
+          <figure class="services__figure">
+            <img src="assets/bucket-mesh.png" alt="Finite element mesh" loading="lazy" />
+            <figcaption>Finite element meshing</figcaption>
+          </figure>
+          <figure class="services__figure">
+            <img src="assets/disp-plot.png" alt="Displacement plot" loading="lazy" />
+            <figcaption>Structural displacement results</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="services__benefits">
+        <div class="benefit-card reveal">
+          <span class="benefit-card__icon"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24Z"/></svg></span>
+          <h3>20&ndash;30% lower manufacturing cost</h3>
+          <p>Data-driven design that protects margins in automotive, heavy machinery, space and defense.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <span class="benefit-card__icon"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24Z"/></svg></span>
+          <h3>Up to 40% weight reduction</h3>
+          <p>Advanced topology and shape optimization with full structural integrity.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <span class="benefit-card__icon"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24Z"/></svg></span>
+          <h3>Faster lightweighting &amp; payload</h3>
+          <p>Higher payload capacity in space &amp; defense, faster lightweighting in automotive.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INSIGHTS (LinkedIn) ===================== -->
+    <section class="section insights" id="insights">
+      <div class="section__head reveal">
+        <span class="section__kicker">Insights &amp; Updates</span>
+        <h2 class="section__title">What we&rsquo;re sharing</h2>
+        <p class="section__intro">
+          Thought leadership from our LinkedIn page &mdash; optimization, engineering and India&rsquo;s drone future.
+        </p>
+      </div>
+
+      <div class="story-grid">
+        <a href="https://www.linkedin.com/posts/bhautik-3d-innovations_droneindustryindia-madeinindiadrones-dronedesign-activity-7457665950809743360-hZvF" target="_blank" rel="noopener" class="story-card reveal">
+          <span class="story-card__tag">Drones</span>
+          <h3>Optimized Structures, Smarter Drones</h3>
+          <p class="story-card__excerpt">Many drone makers import body structures and assemble &mdash; but frames that aren&rsquo;t optimized compromise performance. We bridge the gap with structural optimization and MDO for lighter, stronger, mission-specific designs.</p>
+          <span class="story-card__meta">14 reactions &middot; 3 comments &middot; on LinkedIn</span>
+        </a>
+
+        <a href="https://www.linkedin.com/posts/bhautik-3d-innovations_structuraloptimization-manufacturinginnovation-activity-7468530358259609600-HoPt" target="_blank" rel="noopener" class="story-card reveal">
+          <span class="story-card__tag">Structural Optimization</span>
+          <h3>Cutting Costs, Cutting Weight</h3>
+          <p class="story-card__excerpt">Legacy safety factors leave 30&ndash;40% excess mass in components. Advanced topology and shape optimization deliver 20&ndash;30% lower manufacturing cost and up to 40% weight reduction &mdash; with full structural integrity.</p>
+          <span class="story-card__meta">5 reactions &middot; 1 comment &middot; on LinkedIn</span>
+        </a>
+
+        <a href="https://www.linkedin.com/posts/bhautik-3d-innovations_optimization-engineering-innovation-activity-7465656305136001026-DSkw" target="_blank" rel="noopener" class="story-card reveal">
+          <span class="story-card__tag">Optimization</span>
+          <h3>Beyond Speed: The Real Meaning of Optimization</h3>
+          <p class="story-card__excerpt">Optimization is the art of the best outcome within constraints &mdash; balancing performance, cost, reliability and sustainability. The difference between an average system and an exceptional one.</p>
+          <span class="story-card__meta">3 reactions &middot; 2 comments &middot; on LinkedIn</span>
+        </a>
+      </div>
+
+      <div class="insights__follow reveal">
+        <a href="https://www.linkedin.com/company/bhautik-3d-innovations/" target="_blank" rel="noopener" class="btn btn--ghost">
+          <svg viewBox="0 0 256 256" aria-hidden="true" style="width:0.95em;height:0.95em"><path fill="currentColor" d="M218 218h-38v-60c0-14.3-.3-32.7-20-32.7-20 0-23 15.6-23 31.7v61H99V96h36v16.7h.5c5-9.5 17.3-19.6 35.7-19.6 38.2 0 45.2 25.1 45.2 57.8ZM56.4 79.6a22.2 22.2 0 1 1 0-44.4 22.2 22.2 0 0 1 0 44.4ZM76 218H37V96h39Z"/></svg>
+          Follow us on LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLBRIDGE ===================== -->
+    <section class="section skillbridge" id="skillbridge">
+      <div class="skillbridge__inner reveal">
+        <span class="section__kicker">SkillBridge Academy</span>
+        <h2 class="section__title">From engineers to industry leaders.</h2>
+        <p class="section__intro">
+          Hands-on, industry-grade training across the tools and mindsets that matter &mdash; led by practitioners with
+          decades of experience in global and Indian engineering.
+        </p>
+        <div class="skillbridge__cols">
+          <div class="skillbridge__col">
+            <h3>Simulation</h3>
+            <ul>
+              <li>FEA for design excellence</li>
+              <li>Finite element modeling best practices</li>
+              <li>Post-processing &amp; result interpretation</li>
+              <li>Material modeling &amp; metal fatigue</li>
+              <li>Structural optimization</li>
+              <li>Highly non-linear simulation</li>
+            </ul>
+          </div>
+          <div class="skillbridge__col">
+            <h3>Design</h3>
+            <ul>
+              <li>Design thinking</li>
+              <li>Optimal path from design to reality</li>
+              <li>Design reconstruction</li>
+              <li>Design for Six Sigma (DFSS)</li>
+            </ul>
+          </div>
+          <div class="skillbridge__col">
+            <h3>Testing</h3>
+            <ul>
+              <li>Design validation through prototyping</li>
+              <li>Optimal strain gauging &amp; DAQ setup</li>
+              <li>Test data validation</li>
+              <li>Lifecycle assessment</li>
+            </ul>
+          </div>
+          <div class="skillbridge__col">
+            <h3>Soft Skills</h3>
+            <ul>
+              <li>Storytelling for engineers</li>
+              <li>Presentation &amp; communication</li>
+              <li>Critical thinking &amp; problem solving</li>
+              <li>Teamwork &amp; leadership</li>
+              <li>Business mindset</li>
+            </ul>
+          </div>
+        </div>
+        <div class="skillbridge__tools">
+          <img src="assets/tools-h.png" alt="FEA, CFD and CAD tools we teach and use" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== APPROACH ===================== -->
+    <section class="section approach" id="approach">
+      <div class="section__head reveal">
+        <span class="section__kicker">How We Work</span>
+        <h2 class="section__title">We start with the real-world problem, not a proposal.</h2>
+        <p class="section__intro">
+          Every engagement follows the same arc &mdash; from artistic imagination to tested, manufacturable reality.
+        </p>
+      </div>
+
+      <div class="approach-grid">
+        <article class="approach-step reveal">
+          <span class="approach-step__no">01</span>
+          <h3>Dream</h3>
+          <p>We understand the real-world problem and imagine the possible &mdash; artistic imagination before engineering.</p>
+        </article>
+        <article class="approach-step reveal">
+          <span class="approach-step__no">02</span>
+          <h3>Design</h3>
+          <p>From concept to CAD &mdash; powertrain, platform and general specs are defined and refined.</p>
+        </article>
+        <article class="approach-step reveal">
+          <span class="approach-step__no">03</span>
+          <h3>Test</h3>
+          <p>Simulation-first validation &mdash; FEA, CFD, optimization and prototyping de-risk the design before build.</p>
+        </article>
+        <article class="approach-step reveal">
+          <span class="approach-step__no">04</span>
+          <h3>Deploy</h3>
+          <p>We turn concepts into manufacturable reality &mdash; faster, leaner, smarter &mdash; and partner for the long run.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== TEAM ===================== -->
+    <section class="section team" id="team">
+      <div class="section__head reveal">
+        <span class="section__kicker">Our Team</span>
+        <h2 class="section__title">The minds behind the machines.</h2>
+        <p class="section__intro">
+          Decades of combined experience across global automotive OEMs, research institutes, and start-ups.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card reveal">
+          <div class="team-card__photo">
+            <img src="assets/team-pavan.png" alt="Mr. Pavan Kumar" loading="lazy" />
+          </div>
+          <h3>Mr. Pavan Kumar</h3>
+          <span class="team-card__role">Founder &amp; CEO</span>
+          <p>Mechanical Engineer from NIT Allahabad with an MBA in International Business and 22+ years across L&amp;T, Fiat-Chrysler, Mercury Marine, Honda Research, Paccar Trucks and Altair &mdash; a pioneer in Multi-Disciplinary Optimization.</p>
+        </article>
+
+        <article class="team-card reveal">
+          <div class="team-card__photo">
+            <img src="assets/team-praveen.png" alt="Mr. Praveen Saraswat" loading="lazy" />
+          </div>
+          <h3>Mr. Praveen Saraswat</h3>
+          <span class="team-card__role">Co-Founder &amp; MD</span>
+          <p>Engineering from NIT Allahabad and MBA Marketing from NMIMS Mumbai, with experience across Subros, IOCL and L&amp;T in projects, quality assurance and marketing &mdash; and a passion for skills-led education.</p>
+        </article>
+
+        <article class="team-card reveal">
+          <div class="team-card__photo">
+            <img src="assets/team-chakradhar.png" alt="Dr. Chakradhar Iyyunni" loading="lazy" />
+          </div>
+          <h3>Dr. Chakradhar Iyyunni</h3>
+          <span class="team-card__role">Co-Founder &amp; Advisor</span>
+          <p>B.Tech from IIT-BHU, M.S. from Virginia Tech and Ph.D. from the University of Houston, with 35+ years in risk management, project management and engineering R&amp;D across oil &amp; gas, power and aerospace.</p>
+        </article>
+
+        <article class="team-card reveal">
+          <div class="team-card__photo team-card__photo--initial">AA</div>
+          <h3>Ms. Arti Ahluwalia</h3>
+          <span class="team-card__role">Advisor &amp; UN Representative</span>
+          <p>United Nations Representative-Coordinator for the Commons cluster NGO, with work across 50 Fortune 500 companies and government agencies &mdash; championing re-engineering for functional and institutional overhaul.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="contact__inner reveal">
+        <span class="section__kicker">Start a conversation</span>
+        <h2 class="section__title">Designing an EV? Building on hydrogen? Let&rsquo;s talk.</h2>
+        <p class="contact__lede">Whether you need a drone platform, a retrofit kit, engineering services, or training for your team &mdash; we&rsquo;ll recommend the right starting point.</p>
+        <div class="contact__action">
+          <a href="mailto:info@Bhautik3d.in" class="btn btn--primary" style="padding: 16px 40px; font-size: 1.1rem;">Get in touch &rarr;</a>
+        </div>
+        <div class="contact__facts">
+          <span>Phone: <a href="tel:+918122540431">+91 81225 40431</a> &middot; <a href="tel:+919952049455">+91 99520 49455</a></span>
+          <span>Email: <a href="mailto:info@Bhautik3d.in">info@Bhautik3d.in</a></span>
+          <span>Web: <a href="https://www.bhautik3D.com" target="_blank" rel="noopener">www.bhautik3D.com</a></span>
+          <span>Based in Chennai, India</span>
+          <span>Melrosapuram Road, Maraimalai Nagar, Chennai, Tamil Nadu</span>
+        </div>
+        <div class="contact__social">
+          <a href="https://www.linkedin.com/company/bhautik-3d-innovations/" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+          <a href="https://wa.me/918122540431" target="_blank" rel="noopener" class="social-btn">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#top" class="brand brand--footer">
+        <img src="assets/logo.png" alt="Bhautik 3D Innovations logo" class="brand__logo" width="110" height="53" />
+      </a>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#products">Products</a>
+        <a href="#hydrogen">Hydrogen</a>
+        <a href="#services">Services</a>
+        <a href="#insights">Insights</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__meta">
+        Dream &middot; Design &middot; Deploy &nbsp;&middot;&nbsp; &ldquo;Turning concepts into manufacturable reality &mdash; faster, leaner, smarter.&rdquo;
+      </p>
+      <p class="footer__meta">Designed &amp; Developed in Chennai, India &middot; &copy; <span id="year">2026</span> Bhautik 3D Innovations</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="m48 160 80-80 80 80"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
