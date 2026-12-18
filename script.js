@@ -194,4 +194,66 @@
   /* ---------- Year in footer ---------- */
   const yearEl = $("#year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- Contact form ---------- */
+  const form = $("#enquiryForm");
+  const formNote = $("#formNote");
+  const whatsappQuick = $("#whatsappQuick");
+  const interestSelect = $("#interest");
+
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest("[data-interest]");
+    if (!link || !interestSelect) return;
+    const interest = link.getAttribute("data-interest");
+    if (interest) interestSelect.value = interest;
+  });
+
+  if (form) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = $("#name").value.trim();
+      const company = $("#company").value.trim();
+      const email = $("#email").value.trim();
+      const phone = $("#phone").value.trim();
+      const interest = $("#interest").value.trim();
+      const message = $("#message").value.trim();
+
+      const missing = [];
+      if (!name) missing.push("name");
+      if (!company) missing.push("organisation");
+      if (!email) missing.push("email");
+      if (!interest) missing.push("area of interest");
+      if (!message) missing.push("requirement");
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      if (missing.length || (email && !emailOk)) {
+        formNote.className = "form-note is-error";
+        formNote.textContent = !emailOk && email
+          ? "Please enter a valid email address."
+          : "Please complete the required fields: " + missing.join(", ") + ".";
+        return;
+      }
+
+      const subject = "Website Enquiry - " + interest + " - " + company;
+      const body = [
+        "Name: " + name,
+        "Organisation: " + company,
+        "Email: " + email,
+        "Phone: " + (phone || "Not provided"),
+        "Area of Interest: " + interest,
+        "",
+        "Brief Description of Requirement:",
+        message
+      ].join("\n");
+
+      if (whatsappQuick) {
+        whatsappQuick.href = "https://wa.me/918122540431?text=" + encodeURIComponent("Hi Bhautik 3D, I would like to discuss: " + interest + ". " + message.slice(0, 180));
+      }
+
+      const mailto = "mailto:info@Bhautik3d.in?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      formNote.className = "form-note is-success";
+      formNote.textContent = "Your email draft is ready. Please send it from your email app.";
+      window.location.href = mailto;
+    });
+  }
 })();
