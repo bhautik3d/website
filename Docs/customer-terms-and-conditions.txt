@@ -1,0 +1,155 @@
+================================================================================
+TERMS AND CONDITIONS FOR CUSTOMERS
+BHAUTIK 3D INNOVATIONS (MANUFACTURING-AS-A-SERVICE PLATFORM)
+================================================================================
+Last Updated: December 20, 2026
+
+IMPORTANT: PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY BEFORE USING THE
+BHAUTIK 3D INNOVATIONS PLATFORM OR PLACING ANY ORDER.
+
+By registering an account, uploading CAD files/drawings, requesting a quotation,
+or issuing a Purchase Order ("PO") through the Bhautik 3D Innovations Customer
+Portal (the "Platform"), you ("Customer", "You") agree to be bound by these Terms
+and Conditions ("Terms") with Bhautik 3D Innovations ("Company", "We", "Us").
+
+--------------------------------------------------------------------------------
+1. SCOPE OF SERVICES & PLATFORM ROLE
+--------------------------------------------------------------------------------
+1.1 Bhautik 3D Innovations operates an engineering-led Manufacturing-as-a-Service
+(MaaS) Platform providing design review (DFM/FEA), prototyping, custom part
+manufacturing, surface finishing, testing, and sub-assembly services.
+1.2 We act as your sole contracting party and single point of accountability.
+We may execute manufacturing, machining, finishing, or testing operations
+either in-house or through our vetted network of independent manufacturing
+partners ("Partners").
+1.3 Non-Disclosure of Partner Identity: You acknowledge and agree that the
+identities, locations, pricing, and commercial details of our Partners are
+confidential trade secrets of Bhautik 3D Innovations. You have no right to
+request, discover, or directly contact any Partner assigned to your project.
+
+--------------------------------------------------------------------------------
+2. ACCOUNT REGISTRATION & SECURITY
+--------------------------------------------------------------------------------
+2.1 You must provide accurate, complete, and current corporate details (including
+legal entity name, GSTIN, billing/shipping address, and authorized contact
+details) when creating a Customer Account.
+2.2 You are responsible for maintaining the confidentiality of your login
+credentials and for all activities occurring under your account.
+
+--------------------------------------------------------------------------------
+3. RFQs, DRAWINGS, DFM REVIEW & REVISIONS
+--------------------------------------------------------------------------------
+3.1 Submission of Technical Data: You may submit 3D CAD files (.STEP, .IGES,
+.STL), 2D engineering drawings (.PDF), BOMs, and project scopes via the Platform.
+3.2 Accuracy of Specifications: You warrant that all submitted drawings,
+tolerances (e.g., IS-2102, ISO 2768, SAE), material grades, and GD&T callouts
+are accurate, complete, and legally owned by or licensed to you.
+3.3 DFM / FEA Feedback: Any Design for Manufacturability (DFM) or engineering
+suggestions provided by us are advisory in nature. Final approval of part
+geometry, tolerances, and fitness for intended use remains your responsibility.
+3.4 Drawing Revisions: Once a PO is issued, any design or specification change
+must be submitted formally via the Platform as a "Drawing Revision" (e.g.,
+Rev A to Rev B). Revisions may pause production and result in revised pricing
+and lead times. We are not liable for parts manufactured to an obsolete revision
+if the revision was not formally acknowledged prior to production freeze.
+
+--------------------------------------------------------------------------------
+4. QUOTATIONS, ORDERS, PRICING & PAYMENTS
+--------------------------------------------------------------------------------
+4.1 Quotations issued via the Platform are valid for fifteen (15) calendar days
+unless otherwise stated, and are subject to raw material price fluctuations.
+4.2 A binding contract is formed only when you approve a quotation and issue a
+formal PO (or pay the required advance) and we accept the order in writing via
+the Platform.
+4.3 GST & Taxes: All prices are exclusive of Goods and Services Tax (GST),
+freight, insurance, and applicable statutory levies unless expressly stated.
+4.4 Payment Terms: Unless agreed otherwise in writing on the PO, standard
+payment terms are 50% advance with PO and 50% prior to dispatch upon sharing
+of anonymized CTQ/inspection reports. Delayed payments may attract interest at
+18% per annum and may result in suspension of delivery or account hold.
+
+--------------------------------------------------------------------------------
+5. INTELLECTUAL PROPERTY (IP) & CONFIDENTIALITY
+--------------------------------------------------------------------------------
+5.1 Customer IP: You retain 100% ownership of all CAD files, drawings,
+specifications, and proprietary designs uploaded to the Platform.
+5.2 Limited License: You grant Bhautik 3D Innovations a non-exclusive,
+royalty-free, limited license to use, inspect, watermark, and share anonymized
+versions of your technical files solely as necessary to generate quotes, perform
+DFM reviews, manufacture parts, and carry out quality inspection.
+5.3 Confidentiality: We treat all uploaded technical data as confidential and
+require our vetted Partners to sign strict Non-Disclosure Agreements (NDAs)
+before receiving any anonymized technical data.
+5.4 Platform IP: All software, workflows, UI, DFM templates, and branding on
+the Platform remain the exclusive property of Bhautik 3D Innovations.
+
+--------------------------------------------------------------------------------
+6. LEAD TIMES, DELIVERY & INSPECTION
+--------------------------------------------------------------------------------
+6.1 Lead times quoted on the Platform are estimates based on current capacity
+and material availability. While we strive for on-time delivery, time is not of
+the essence unless explicitly guaranteed in a signed SLA.
+6.2 Risk of Loss: Unless otherwise specified in the PO, risk of loss transfers
+to you upon handover of the shipment to the carrier (Ex-Works / FOB basis).
+6.3 Receiving Inspection: You must inspect delivered parts within seven (7)
+calendar days of receipt. Any claims regarding shortages, transit damage, or
+non-conformance with agreed CTQ/drawing specifications must be raised via the
+Platform Query Thread within this 7-day window, supported by photos and
+measurement data. Failure to notify within 7 days constitutes deemed acceptance.
+
+--------------------------------------------------------------------------------
+7. LIMITED WARRANTY & REMEDIES
+--------------------------------------------------------------------------------
+7.1 We warrant that manufactured parts will conform materially to the final
+approved 2D drawings, material specifications, and agreed tolerance standards.
+7.2 Sole Remedy: For verified non-conforming parts reported within the 7-day
+inspection window, our sole obligation and your exclusive remedy shall be, at
+our option, to rework, replace, or refund the unit price of the defective parts.
+7.3 Exclusions: This warranty does not cover defects arising from Customer's
+design errors, improper assembly, misuse, unauthorized modifications, or
+end-use operating conditions not disclosed in the project scope.
+
+--------------------------------------------------------------------------------
+8. LIMITATION OF LIABILITY
+--------------------------------------------------------------------------------
+8.1 To the maximum extent permitted by law, Bhautik 3D Innovations shall not be
+liable for any indirect, incidental, special, punitive, or consequential
+damages, including loss of profits, revenue, data, or business interruption.
+8.2 Our total aggregate liability arising out of or relating to any order shall
+not exceed the total amount actually paid by you for the specific order giving
+rise to the claim.
+
+--------------------------------------------------------------------------------
+9. COMPLIANCE & EXPORT CONTROL
+--------------------------------------------------------------------------------
+9.1 You warrant that your designs do not violate any applicable Indian laws,
+defense/aerospace export controls, or third-party intellectual property rights.
+We reserve the right to reject any RFQ involving prohibited, illegal, or
+unsafe items without liability.
+
+--------------------------------------------------------------------------------
+10. FORCE MAJEURE
+--------------------------------------------------------------------------------
+10.1 Neither party shall be liable for delays or failure to perform caused by
+events beyond reasonable control, including natural disasters, pandemics,
+strikes, government restrictions, raw material shortages, or logistics disruptions.
+
+--------------------------------------------------------------------------------
+11. GOVERNING LAW & DISPUTE RESOLUTION
+--------------------------------------------------------------------------------
+11.1 These Terms shall be governed by and construed in accordance with the laws
+of India.
+11.2 Any dispute arising out of or in connection with these Terms shall first be
+attempted to be resolved amicably within thirty (30) days. Failing which, the
+dispute shall be subject to the exclusive jurisdiction of the competent courts
+in Chennai, Tamil Nadu, India (or settled by arbitration under the Arbitration
+and Conciliation Act, 1996, with the seat of arbitration in Chennai).
+
+--------------------------------------------------------------------------------
+12. CONTACT & AMENDMENTS
+--------------------------------------------------------------------------------
+We reserve the right to update these Terms at any time by posting the revised
+version on the Platform. Continued use of the Platform constitutes acceptance.
+For legal inquiries, contact Bhautik 3D Innovations via the contact details
+listed on our official website.
+================================================================================

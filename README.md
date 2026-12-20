@@ -1,59 +1,35 @@
-# Bhautik 3D Innovations — Corporate Website
+# Bhautik 3D Innovations Website
 
-Static corporate website for **Bhautik 3D Innovations** — an India-based engineering
-company building sustainable mobility: heavy-lift H2-VTOL drones, hydrogen retrofit
-kits, H2/Diesel blended IC engines, Type 3 & Type 4 hydrogen tanks, and CAD/CAE/CFD
-engineering services.
+Static site with Netlify Functions for portal password reset emails.
 
-**Tagline:** Dream &middot; Design &middot; Deploy — *"Turning concepts into manufacturable
-reality — faster, leaner, smarter."*
+## Local
+Open `index.html` in a browser. Portal data is stored in browser `localStorage` (demo).
 
-## Sections
+## Netlify setup
+1. Push this repo to GitHub.
+2. In Netlify: **Add new site** -> **Import from Git** -> select repo.
+3. Build settings:
+   - Build command: *(leave empty)*
+   - Publish directory: `.`
+   - Functions directory: `netlify/functions` (also set by `netlify.toml`)
+4. Add environment variables (Site settings -> Environment variables):
 
-- **Hero** — animated stat counters, gradient headline, background product render
-- **About** — mission, focus areas, partner logos (DIMEX Green, Applied Aero-Labs, Huezone Solutions)
-- **Capabilities** — three pillars: Products & Platforms, Engineering Services, SkillBridge Academy
-- **Products** — HA-LE Heavy-Lift VTOL Drones, H2Fit, On-Road Mobility, Type 3/4 Tanks, H2/Diesel IC Engines — framed as "Proof of Work" for our product design & development expertise
-- **Hydrogen** — "Our Bet on Hydrogen" stat block
-- **Services** — structural optimization / CAD / CFD showcase gallery
-- **Why Now** — "Cost of Inaction" urgency section: free 30-min feasibility review, WhatsApp / phone / email CTAs
-- **Insights** — curated LinkedIn posts with links
-- **SkillBridge** — training tracks (Simulation, Design, Testing, Soft Skills)
-- **Approach** — Dream → Design → Test → Deploy
-- **Team** — founders & advisors
-- **Contact** — phone, email, address, LinkedIn / WhatsApp
-
-## Features
-
-- 3 color themes: **Ignition** (brand orange, default), **Hydrogen**, **Eco** — each with light & dark mode
-- Sticky blurred navigation with scroll-spy active states
-- Scroll progress bar, reveal-on-scroll animations, animated counters
-- Fully responsive (desktop → mobile) with a mobile menu
-- Reduced-motion support (`prefers-reduced-motion`)
-
-## Files
-
-| Path | Description |
-| --- | --- |
-| `index.html` | Page structure & content |
-| `styles.css` | Theme tokens, layout & responsive styles |
-| `script.js` | Theme picker, nav, scroll spy, counters, reveals |
-| `assets/` | Optimized images (logo, products, team, engineering galleries) |
-
-## Usage
-
-Serve the folder with any static server, e.g.:
-
-```bash
-cd bhautik3d
-python3 -m http.server 8000
+```env
+SMTP_HOST=smtp.zoho.in
+SMTP_PORT=465
+SMTP_SECURE=true
+SMTP_USER=info@Bhautik3d.in
+SMTP_PASS=your_zoho_app_password
+MAIL_FROM=info@Bhautik3d.in
 ```
 
-Then open <http://localhost:8000>.
+5. Deploy.
 
-## Notes
+## Forgot password flow
+- User enters account type, registered email, and registered contact number.
+- Frontend verifies against local demo account data and calls `/.netlify/functions/forgot-password`.
+- Function sends reset email via SMTP (Zoho).
+- If mail function/env is unavailable, frontend falls back to opening a `mailto:` draft.
 
-- Theme preference is persisted in `localStorage` under `b3d-theme`.
-- Source materials (`.pptx`, `.pdf`, `Images.zip`, `Images/`) are **not** committed —
-  see `.gitignore`.
-- Default theme is Ignition in light mode.
+## Important production note
+Current portal accounts/projects are demo data in browser `localStorage`. For real multi-user production, move users/projects/reset tokens to a database and verify/reset on the backend.

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hydrogen" data-default-theme="hydrogen" data-theme-key="b3d-theme-portal" class="theme-light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhautik 3D Innovations Customer Dashboard." />
+  <title>Customer Dashboard | Bhautik 3D Innovations</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function(){var k='b3d-theme-portal',r;try{r=localStorage.getItem(k)}catch(e){}var p='hydrogen',m='light';if(r){try{var d=JSON.parse(r);if(d&&d.p)p=d.p;if(d&&d.m)m=d.m}catch(e){}}var $=document.documentElement;$.setAttribute('data-theme',p);$.classList.add(m==='dark'?'theme-dark':'theme-light');try{localStorage.setItem(k,JSON.stringify({p:p,m:m}))}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="index.html#home" class="brand" aria-label="Bhautik 3D Innovations home">
+        <img src="assets/logo.png" alt="Bhautik 3D Innovations logo" class="brand__logo" width="120" height="58" />
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="index.html#home" class="nav__link">Home</a>
+        <a href="customer-dashboard.html" class="nav__link nav__link--active">Customer Dashboard</a>
+        <a href="partner.html" class="nav__link">Partner Portal</a>
+      </nav>
+      <div class="nav__actions">
+        <div class="theme-picker">
+          <button class="theme-picker__trigger" id="themePickerTrigger" aria-label="Choose theme" aria-expanded="false" aria-haspopup="true">
+            <span class="theme-picker__swatch"></span>
+            <svg class="theme-picker__chevron" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 96l80 80 80-80"/></svg>
+          </button>
+          <div class="theme-picker__dropdown" id="themePickerDropdown" role="listbox" aria-label="Select theme">
+            <button class="theme-option" data-theme="ignition" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#ed7d31"></span><span class="theme-option__label">Ignition</span></button>
+            <button class="theme-option" data-theme="hydrogen" role="option" aria-selected="true"><span class="theme-option__dot" style="--dot:#22d3ee"></span><span class="theme-option__label">Hydrogen</span></button>
+            <button class="theme-option" data-theme="eco" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#22c55e"></span><span class="theme-option__label">Eco</span></button>
+            <div class="theme-picker__divider"></div>
+            <div class="theme-picker__mode"><span>Dark mode</span><button class="theme-picker__toggle" id="themeModeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode"><span class="theme-picker__toggle-knob"></span></button></div>
+          </div>
+        </div>
+        <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"><path d="M40 128h176M40 64h176M40 192h176"/></g></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="page-hero page-hero--partner">
+      <div class="page-hero__bg" aria-hidden="true">
+        <img src="assets/About%20Us%20Impeller%20light.PNG" alt="" class="page-hero__img" />
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="page-hero__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Customer Portal</p>
+        <h1 class="page-hero__title">Customer Dashboard</h1>
+        <p class="page-hero__lede">Manage your RFQs, track project status, and communicate with the Bhautik 3D engineering team.</p>
+      </div>
+    </section>
+    <section class="section partner-page" id="customer-dashboard">
+      <div id="customerGateMsg" class="contact-panel" style="max-width:720px;margin:0 auto;display:none;">
+        <span class="section__kicker">Login Required</span>
+        <h2 class="portal-card__title">Please Log In</h2>
+        <p class="contact-panel__lead">Log in to access your customer dashboard.</p>
+        <div class="form-actions"><a class="btn btn--primary" href="customer.html">Go to Customer Login</a></div>
+      </div>
+      <div class="portal-app" id="customerApp">
+        <aside class="portal-sidebar">
+          <div class="portal-sidebar__title">Customer Portal</div>
+          <button class="portal-nav__item is-active" data-cview="dashboard">Overview Dashboard</button>
+          <button class="portal-nav__item" data-cview="new-project">Submit Project / RFQ</button>
+          <button class="portal-nav__item" data-cview="projects">Project Status</button>
+          <button class="portal-nav__item" data-cview="messages">Messages &amp; Archive</button>
+          <a class="portal-nav__item" href="Docs/customer-terms-and-conditions.txt" target="_blank" rel="noopener" style="text-decoration:none;display:block">Terms &amp; Conditions</a>
+          <div class="portal-sidebar__spacer"></div>
+          <div class="portal-sidebar__user" id="custUserLabel"></div>
+          <button class="btn btn--ghost btn--sm" id="customerLogout">Logout</button>
+        </aside>
+
+        <div class="portal-main">
+          <!-- Dashboard -->
+          <div class="portal-view is-active" id="cview-dashboard">
+            <div class="portal-view__head">
+              <div><span class="section__kicker">Overview Dashboard</span><h2 class="portal-card__title">Command Overview</h2></div>
+              <button class="btn btn--primary btn--sm" id="goNewProject">+ Submit New Project / RFQ</button>
+            </div>
+            <div class="kpi-grid">
+              <div class="kpi-card"><span class="kpi-card__label">Active Orders</span><span class="kpi-card__value" id="kpiActive">0</span></div>
+              <div class="kpi-card"><span class="kpi-card__label">Pending Quotes</span><span class="kpi-card__value" id="kpiQuotes">0</span></div>
+              <div class="kpi-card"><span class="kpi-card__label">Open Queries</span><span class="kpi-card__value" id="kpiQueries">0</span></div>
+              <div class="kpi-card"><span class="kpi-card__label">On-Time Delivery</span><span class="kpi-card__value" id="kpiOntime">100%</span></div>
+            </div>
+            <div class="portal-section">
+              <h3 class="portal-section__title">Active Projects</h3>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Project ID</th><th>Part / Assembly</th><th>Process</th><th>Current Stage</th><th>Target Delivery</th><th>Action</th></tr></thead>
+                  <tbody id="custProjectsTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- New Project Wizard -->
+          <div class="portal-view" id="cview-new-project">
+            <div class="portal-view__head"><div><span class="section__kicker">Submit Project &amp; Drawings</span><h2 class="portal-card__title">New Project / RFQ</h2></div></div>
+            <div class="wizard-steps">
+              <button class="wizard-step is-active" data-step="1"><span>1</span> Project Scope &amp; Specs</button>
+              <button class="wizard-step" data-step="2"><span>2</span> Drawings &amp; Files</button>
+              <button class="wizard-step" data-step="3"><span>3</span> Commercial &amp; Review</button>
+            </div>
+            <form id="rfqForm" class="contact-form">
+              <div class="wizard-panel is-active" data-step-panel="1">
+                <div class="form-grid">
+                  <label class="field"><span>Project Title *</span><input type="text" id="rfq_title" required placeholder="e.g. UAV Motor Mount Bracket" /></label>
+                  <label class="field"><span>Application Domain *</span>
+                    <select id="rfq_domain" required><option value="">Select domain</option><option>Drone</option><option>Aerospace</option><option>Automotive</option><option>Robotics</option><option>Industrial</option><option>Others</option></select>
+                  </label>
+                </div>
+                <label class="field"><span>Detailed Project Scope *</span><textarea id="rfq_scope" rows="4" required placeholder="Assembly requirements, operating loads, environment, special notes..."></textarea></label>
+                <div class="form-grid">
+                  <label class="field"><span>Process *</span><select id="rfq_process" required><option value="">Select process</option><option>CNC Machining</option><option>Sheet Metal</option><option>Casting/Molding</option><option>Metal 3D Printing/LPBF</option><option>Surface Finish</option><option>Sub-Assembly</option></select></label>
+                  <label class="field"><span>Quantity *</span><input type="text" id="rfq_qty" required placeholder="e.g. 50 pcs" /></label>
+                  <label class="field"><span>Material Grade</span><input type="text" id="rfq_material" placeholder="e.g. Al 6061-T6" /></label>
+                  <label class="field"><span>Surface Finish</span><input type="text" id="rfq_finish" placeholder="e.g. Anodized" /></label>
+                  <label class="field"><span>Tolerance Standard</span><select id="rfq_tolerance"><option value="">Select</option><option>IS-2102 MED</option><option>ISO 2768-m</option><option>SAE</option><option>Custom (in drawing)</option></select></label>
+                  <label class="field"><span>Target Delivery Date</span><input type="date" id="rfq_date" /></label>
+                </div>
+                <div class="form-actions"><button type="button" class="btn btn--primary btn--sm" data-next-step="2">Next: Drawings &amp; Files</button></div>
+              </div>
+
+              <div class="wizard-panel" data-step-panel="2">
+                <label class="field"><span>Engineering Drawings &amp; Files</span>
+                  <input type="file" id="rfq_files" multiple accept=".step,.stp,.iges,.igs,.stl,.pdf,.zip,.dwg,.dxf" />
+                  <small>Supported: .STEP, .IGES, .STL, .PDF (2D GD&T), .ZIP. Files are listed for RFQ reference in this demo.</small>
+                </label>
+                <div id="rfqFileList" class="file-list"></div>
+                <div class="field"><span>File Checklist (mark uploads)</span>
+                  <div class="check-grid">
+                    <label class="check-item"><input type="checkbox" id="rfq_tag_3d" /> 3D CAD Model</label>
+                    <label class="check-item"><input type="checkbox" id="rfq_tag_2d" /> 2D Tolerance Drawing</label>
+                    <label class="check-item"><input type="checkbox" id="rfq_tag_bom" /> BOM</label>
+                    <label class="check-item"><input type="checkbox" id="rfq_tag_ref" /> Reference Photo</label>
+                  </div>
+                </div>
+                <label class="check-item check-item--row"><input type="checkbox" id="rfq_dfm" /> Request DFM / FEA review before manufacturing.</label>
+                <div class="form-actions"><button type="button" class="btn btn--ghost btn--sm" data-next-step="1">Back</button><button type="button" class="btn btn--primary btn--sm" data-next-step="3">Next: Review &amp; Submit</button></div>
+              </div>
+
+              <div class="wizard-panel" data-step-panel="3">
+                <div class="form-grid">
+                  <label class="field"><span>Billing / Shipping Address</span><input type="text" id="rfq_address" placeholder="Address" /></label>
+                  <label class="field"><span>Confidentiality</span>
+                    <label class="check-item check-item--row"><input type="checkbox" id="rfq_nda" checked /> I agree to the standard NDA / confidentiality terms.</label>
+                  </label>
+                </div>
+                <div class="review-box" id="rfqReview"></div>
+                <p class="form-note" id="rfqNote" role="status" aria-live="polite"></p>
+                <div class="form-actions"><button type="button" class="btn btn--ghost btn--sm" data-next-step="2">Back</button><button type="submit" class="btn btn--primary">Submit RFQ</button></div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Project Detail -->
+          <div class="portal-view" id="cview-projects">
+            <div class="portal-view__head"><div><span class="section__kicker">Project Detail &amp; Status</span><h2 class="portal-card__title">Project Tracking</h2></div></div>
+            <div id="customerProjectDetail" class="project-detail"></div>
+          </div>
+
+          <!-- Messages -->
+          <div class="portal-view" id="cview-messages">
+            <div class="portal-view__head"><div><span class="section__kicker">Messages &amp; Archive</span><h2 class="portal-card__title">Inbox &amp; Order History</h2></div></div>
+            <div class="portal-section">
+              <h3 class="portal-section__title">Unified Inbox</h3>
+              <div id="customerInbox" class="project-list"></div>
+            </div>
+            <div class="portal-section">
+              <h3 class="portal-section__title">Completed Orders / Reorder</h3>
+              <div id="customerArchive" class="project-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+  <footer class="footer"><div class="footer__bottom"><p>&copy; <span id="year">2026</span> Bhautik 3D Innovations. All rights reserved.</p><p><a href="index.html#home">Back to Home</a></p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

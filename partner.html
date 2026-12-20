@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hydrogen" data-default-theme="hydrogen" data-theme-key="b3d-theme-portal" class="theme-light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhautik 3D Innovations Partner Portal - manufacturing partner onboarding, blind RFQ bidding, and job management." />
+  <title>Partner Portal | Bhautik 3D Innovations</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function(){var k='b3d-theme-portal',r;try{r=localStorage.getItem(k)}catch(e){}var p='hydrogen',m='light';if(r){try{var d=JSON.parse(r);if(d&&d.p)p=d.p;if(d&&d.m)m=d.m}catch(e){}}var $=document.documentElement;$.setAttribute('data-theme',p);$.classList.add(m==='dark'?'theme-dark':'theme-light');try{localStorage.setItem(k,JSON.stringify({p:p,m:m}))}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="index.html#home" class="brand" aria-label="Bhautik 3D Innovations home">
+        <img src="assets/logo.png" alt="Bhautik 3D Innovations logo" class="brand__logo" width="120" height="58" />
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="index.html#home" class="nav__link">Home</a>
+        <a href="customer.html" class="nav__link">Customer Portal</a>
+        <a href="partner.html" class="nav__link nav__link--active">Partner Portal</a>
+      </nav>
+      <div class="nav__actions">
+        <div class="theme-picker">
+          <button class="theme-picker__trigger" id="themePickerTrigger" aria-label="Choose theme" aria-expanded="false" aria-haspopup="true">
+            <span class="theme-picker__swatch"></span>
+            <svg class="theme-picker__chevron" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 96l80 80 80-80"/></svg>
+          </button>
+          <div class="theme-picker__dropdown" id="themePickerDropdown" role="listbox" aria-label="Select theme">
+            <button class="theme-option" data-theme="ignition" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#ed7d31"></span><span class="theme-option__label">Ignition</span></button>
+            <button class="theme-option" data-theme="hydrogen" role="option" aria-selected="true"><span class="theme-option__dot" style="--dot:#22d3ee"></span><span class="theme-option__label">Hydrogen</span></button>
+            <button class="theme-option" data-theme="eco" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#22c55e"></span><span class="theme-option__label">Eco</span></button>
+            <div class="theme-picker__divider"></div>
+            <div class="theme-picker__mode"><span>Dark mode</span><button class="theme-picker__toggle" id="themeModeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode"><span class="theme-picker__toggle-knob"></span></button></div>
+          </div>
+        </div>
+        <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"><path d="M40 128h176M40 64h176M40 192h176"/></g></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="page-hero page-hero--partner">
+      <div class="page-hero__bg" aria-hidden="true">
+        <img src="assets/About%20Us%20Impeller%20light.PNG" alt="" class="page-hero__img" />
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="page-hero__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Manufacturing Partner Portal</p>
+        <h1 class="page-hero__title">Partner Portal</h1>
+        <p class="page-hero__lede">Join Bhautik 3D Innovations' manufacturing network. Receive blind RFQs, submit quotes, and manage active jobs through a secure execution workspace.</p>
+      </div>
+    </section>
+
+    <section class="section partner-page" id="partner-access">
+      <div class="portal-grid">
+        <div class="contact-panel reveal">
+          <span class="section__kicker">New Manufacturing Partner</span>
+          <h2 class="portal-card__title">Partner Registration</h2>
+          <p class="contact-panel__lead">Register your company to receive relevant RFQs from Bhautik 3D Innovations.</p>
+          <form class="contact-form" id="partnerRegisterForm" novalidate>
+            <div class="form-grid">
+              <label class="field"><span>Company Name *</span><input type="text" id="reg_company" required placeholder="Company name" /></label>
+              <label class="field"><span>Contact Person *</span><input type="text" id="reg_contact" required placeholder="Full name" /></label>
+              <label class="field"><span>Contact Number *</span><input type="tel" id="reg_phone" required placeholder="+91 ..." /></label>
+              <label class="field"><span>City *</span><input type="text" id="reg_city" required placeholder="City" /></label>
+            </div>
+            <label class="field"><span>Email ID (Login) *</span><input type="email" id="reg_email" required placeholder="you@company.com" autocomplete="email" /></label>
+            <div class="form-grid">
+              <div class="password-wrap">
+                <label class="field"><span>Set New Password *</span><input type="password" id="reg_password" required placeholder="Create password" autocomplete="new-password" /></label>
+                <button type="button" class="password-toggle" data-toggle-password="reg_password" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.7"/></svg></button>
+              </div>
+              <div class="password-wrap">
+                <label class="field"><span>Confirm Password *</span><input type="password" id="reg_password2" required placeholder="Confirm password" autocomplete="new-password" /></label>
+                <button type="button" class="password-toggle" data-toggle-password="reg_password2" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.7"/></svg></button>
+              </div>
+            </div>
+            <label class="check-item check-item--row" style="margin-top:10px">
+              <input type="checkbox" id="reg_terms" required />
+              <span>I have read and agree to the <a class="link-btn" href="Docs/partner-terms-and-conditions.txt" target="_blank" rel="noopener">Partner Terms &amp; Conditions</a>. *</span>
+            </label>
+            <p class="form-note" id="regNote" role="status" aria-live="polite"></p>
+            <div class="form-actions"><button type="submit" class="btn btn--primary">Register &amp; Access Portal</button></div>
+          </form>
+        </div>
+
+        <div class="contact-panel reveal">
+          <span class="section__kicker">Registered Partner</span>
+          <h2 class="portal-card__title">Partner Login</h2>
+          <p class="contact-panel__lead">Log in to view blind RFQs and manage active jobs.</p>
+          <form class="contact-form" id="partnerLoginForm" novalidate>
+            <label class="field"><span>Email ID *</span><input type="email" id="login_email" required placeholder="you@company.com" autocomplete="username" /></label>
+            <div class="password-wrap">
+              <label class="field"><span>Password *</span><input type="password" id="login_password" required placeholder="Your password" autocomplete="current-password" /></label>
+              <button type="button" class="password-toggle" data-toggle-password="login_password" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.7"/></svg></button>
+            </div>
+            <p class="form-note" id="loginNote" role="status" aria-live="polite"></p>
+              <p class="form-note" id="partner-session-note" style="display:none">You are already logged in. <a class="link-btn" href="partner-dashboard.html">Open Partner Dashboard</a></p>
+            <div class="form-actions"><button type="submit" class="btn btn--primary">Login</button></div>
+          </form>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;align-items:center">
+            <a class="link-btn" href="forgot-password.html?role=partner">Forgot password?</a>
+            <a class="link-btn" href="partner-dashboard.html">Go to Dashboard</a>
+          </div>
+          <div class="portal-side-note"><p><strong>Note:</strong> Customer identities are masked in RFQs. All communication and dispatch are routed through Bhautik 3D Innovations.</p></div>
+        </div>
+      </div>
+
+
+    </section>
+
+    <!-- ADMIN ACCESS: only at bottom of Partner Page -->
+    <section class="section admin-gate" id="admin-access">
+      <div class="admin-gate__inner">
+        <details class="admin-disclosure">
+          <summary class="admin-disclosure__summary">
+            <span class="section__kicker">Restricted</span>
+            <span class="admin-disclosure__title">Bhautik 3D Internal Admin Access</span>
+            <span class="admin-disclosure__hint">Authorized personnel only</span>
+          </summary>
+          <div class="admin-disclosure__body">
+            <div class="portal-grid">
+              <div class="contact-panel">
+                <h2 class="portal-card__title">Admin Login</h2>
+                <p class="contact-panel__lead">Admin command center for RFQ routing, quoting, sanitization, and delivery control.</p>
+                <form class="contact-form" id="adminLoginForm" novalidate>
+                  <label class="field"><span>Admin Email *</span><input type="email" id="admin_email" required placeholder="admin@bhautik3d.in" autocomplete="username" /></label>
+                  <div class="password-wrap">
+                    <label class="field"><span>Password *</span><input type="password" id="admin_password" required placeholder="Admin password" autocomplete="current-password" /></label>
+                    <button type="button" class="password-toggle" data-toggle-password="admin_password" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.7"/></svg></button>
+                  </div>
+                  <p class="form-note" id="adminNote" role="status" aria-live="polite"></p>
+                  <div class="form-actions"><button type="submit" class="btn btn--primary">Login as Admin</button></div>
+                </form>
+
+              </div>
+              <div class="contact-panel">
+                <h2 class="portal-card__title">Admin Control Scope</h2>
+                <ul class="check-list">
+                  <li>Project master list &amp; RFQ routing</li>
+                  <li>Blind bid comparison &amp; margin calculator</li>
+                  <li>Order split / reassignment</li>
+                  <li>Milestone gatekeeping &amp; publish to customer</li>
+                  <li>Document sanitization vault</li>
+                  <li>Dual-channel customer/partner messages</li>
+                </ul>
+                <p class="muted-note" style="margin-top:14px">After login, the admin command center opens on a separate page.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer__bottom"><p>&copy; <span id="year">2026</span> Bhautik 3D Innovations. All rights reserved.</p><p><a href="index.html#home">Back to Home</a></p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

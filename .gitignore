@@ -1,17 +1,4 @@
-# Source materials (large binaries, not part of the site)
-Bhautik 3D Core Team.pptx
-Bhautik Brochure_FULL.pptx
-Services Bhautik3d.pdf
-Images.zip
-Images/
-
-# OS / editor noise
 .DS_Store
-Thumbs.db
-*.swp
-*~
-
-# Server / runtime
-__pycache__/
-*.py[cod]
-*.log
+node_modules/
+.netlify/
+.env

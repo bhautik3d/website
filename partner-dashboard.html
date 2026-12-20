@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hydrogen" data-default-theme="hydrogen" data-theme-key="b3d-theme-portal" class="theme-light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhautik 3D Innovations Partner Dashboard." />
+  <title>Partner Dashboard | Bhautik 3D Innovations</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function(){var k='b3d-theme-portal',r;try{r=localStorage.getItem(k)}catch(e){}var p='hydrogen',m='light';if(r){try{var d=JSON.parse(r);if(d&&d.p)p=d.p;if(d&&d.m)m=d.m}catch(e){}}var $=document.documentElement;$.setAttribute('data-theme',p);$.classList.add(m==='dark'?'theme-dark':'theme-light');try{localStorage.setItem(k,JSON.stringify({p:p,m:m}))}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="index.html#home" class="brand" aria-label="Bhautik 3D Innovations home">
+        <img src="assets/logo.png" alt="Bhautik 3D Innovations logo" class="brand__logo" width="120" height="58" />
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="index.html#home" class="nav__link">Home</a>
+        <a href="customer.html" class="nav__link">Customer Portal</a>
+        <a href="partner-dashboard.html" class="nav__link nav__link--active">Partner Dashboard</a>
+      </nav>
+      <div class="nav__actions">
+        <div class="theme-picker">
+          <button class="theme-picker__trigger" id="themePickerTrigger" aria-label="Choose theme" aria-expanded="false" aria-haspopup="true">
+            <span class="theme-picker__swatch"></span>
+            <svg class="theme-picker__chevron" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 96l80 80 80-80"/></svg>
+          </button>
+          <div class="theme-picker__dropdown" id="themePickerDropdown" role="listbox" aria-label="Select theme">
+            <button class="theme-option" data-theme="ignition" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#ed7d31"></span><span class="theme-option__label">Ignition</span></button>
+            <button class="theme-option" data-theme="hydrogen" role="option" aria-selected="true"><span class="theme-option__dot" style="--dot:#22d3ee"></span><span class="theme-option__label">Hydrogen</span></button>
+            <button class="theme-option" data-theme="eco" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#22c55e"></span><span class="theme-option__label">Eco</span></button>
+            <div class="theme-picker__divider"></div>
+            <div class="theme-picker__mode"><span>Dark mode</span><button class="theme-picker__toggle" id="themeModeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode"><span class="theme-picker__toggle-knob"></span></button></div>
+          </div>
+        </div>
+        <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"><path d="M40 128h176M40 64h176M40 192h176"/></g></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="page-hero page-hero--partner">
+      <div class="page-hero__bg" aria-hidden="true">
+        <img src="assets/About%20Us%20Impeller%20light.PNG" alt="" class="page-hero__img" />
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="page-hero__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Manufacturing Partner Portal</p>
+        <h1 class="page-hero__title">Partner Dashboard</h1>
+        <p class="page-hero__lede">Manage your profile, review blind RFQs, submit bids, and track active jobs.</p>
+      </div>
+    </section>
+    <section class="section partner-page" id="partner-dashboard">
+      <div id="partnerGateMsg" class="contact-panel" style="max-width:720px;margin:0 auto;display:none;">
+        <span class="section__kicker">Login Required</span>
+        <h2 class="portal-card__title">Please Log In</h2>
+        <p class="contact-panel__lead">Log in to access your partner dashboard.</p>
+        <div class="form-actions"><a class="btn btn--primary" href="partner.html">Go to Partner Login</a></div>
+      </div>
+      <div class="portal-app" id="partnerApp">
+        <aside class="portal-sidebar">
+          <div class="portal-sidebar__title">Partner Portal</div>
+          <button class="portal-nav__item is-active" data-pview="profile">Company &amp; Capability Profile</button>
+          <button class="portal-nav__item" data-pview="board">Open RFQ Board</button>
+          <button class="portal-nav__item" data-pview="jobs">Active Jobs</button>
+          <a class="portal-nav__item" href="Docs/partner-terms-and-conditions.txt" target="_blank" rel="noopener" style="text-decoration:none;display:block">Terms &amp; Conditions</a>
+          <div class="portal-sidebar__spacer"></div>
+          <div class="portal-sidebar__user" id="partnerUserLabel"></div>
+          <button class="btn btn--ghost btn--sm" id="partnerLogout">Logout</button>
+        </aside>
+        <div class="portal-main">
+          <div class="portal-view is-active" id="pview-profile">
+            <div class="portal-view__head"><div><span class="section__kicker">Profile &amp; Capabilities</span><h2 class="portal-card__title">Company Profile</h2></div></div>
+            <form class="contact-form" id="partnerProfileForm">
+              <div class="form-grid">
+                <label class="field"><span>Company Name</span><input type="text" id="prof_company" /></label>
+                <label class="field"><span>Contact Person</span><input type="text" id="prof_contact" /></label>
+                <label class="field"><span>Contact Number</span><input type="tel" id="prof_phone" /></label>
+                <label class="field"><span>City</span><input type="text" id="prof_city" /></label>
+                <label class="field"><span>Company CIN</span><input type="text" id="prof_cin" placeholder="CIN" /></label>
+                <label class="field"><span>GST Number</span><input type="text" id="prof_gst" placeholder="GSTIN" /></label>
+              </div>
+              <label class="field"><span>Factory Address</span><textarea id="prof_address" rows="2" placeholder="Factory address"></textarea></label>
+              <label class="field"><span>Machine List / Capability</span><textarea id="prof_machines" rows="3" placeholder="e.g. 3-axis VMC x2, 5-axis, Laser cutting, LPBF..."></textarea></label>
+              <div class="form-grid">
+                <label class="field"><span>Materials Handled</span><input type="text" id="prof_materials" placeholder="Al 6061, SS304, MS, ABS..." /></label>
+                <label class="field"><span>Quality Certs</span><input type="text" id="prof_certs" placeholder="ISO 9001, etc." /></label>
+              </div>
+              <label class="field"><span>Bank Details (for payouts)</span><input type="text" id="prof_bank" placeholder="Account / IFSC (stored locally in demo)" /></label>
+              <p class="form-note" id="profNote" role="status" aria-live="polite"></p>
+              <div class="form-actions"><button type="submit" class="btn btn--primary btn--sm">Save Profile</button></div>
+            </form>
+          </div>
+
+          <div class="portal-view" id="pview-board">
+            <div class="portal-view__head"><div><span class="section__kicker">Open RFQ Board (Blind Bidding)</span><h2 class="portal-card__title">Available RFQs</h2></div></div>
+            <p class="muted-note">Customer identity is masked. Drawings are shared as anonymized/Bhautik-branded RFQ packages in production; this demo shows RFQ details for bidding.</p>
+            <div id="partnerRfqBoard" class="project-list"></div>
+          </div>
+
+          <div class="portal-view" id="pview-jobs">
+            <div class="portal-view__head"><div><span class="section__kicker">Active Jobs</span><h2 class="portal-card__title">My Active Jobs</h2></div></div>
+            <div id="partnerJobs" class="project-list"></div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+  <footer class="footer"><div class="footer__bottom"><p>&copy; <span id="year">2026</span> Bhautik 3D Innovations. All rights reserved.</p><p><a href="index.html#home">Back to Home</a></p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

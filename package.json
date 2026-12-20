@@ -1,0 +1,9 @@
+{
+  "name": "bhautik3d-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bhautik 3D Innovations static website with Netlify functions",
+  "dependencies": {
+    "nodemailer": "^6.9.15"
+  }
+}

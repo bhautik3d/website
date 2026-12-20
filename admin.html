@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hydrogen" data-default-theme="hydrogen" data-theme-key="b3d-theme-portal" class="theme-light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhautik 3D Innovations Admin Command Center." />
+  <title>Admin Portal | Bhautik 3D Innovations</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function(){var k='b3d-theme-portal',r;try{r=localStorage.getItem(k)}catch(e){}var p='hydrogen',m='light';if(r){try{var d=JSON.parse(r);if(d&&d.p)p=d.p;if(d&&d.m)m=d.m}catch(e){}}var $=document.documentElement;$.setAttribute('data-theme',p);$.classList.add(m==='dark'?'theme-dark':'theme-light');try{localStorage.setItem(k,JSON.stringify({p:p,m:m}))}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a href="index.html#home" class="brand" aria-label="Bhautik 3D Innovations home">
+        <img src="assets/logo.png" alt="Bhautik 3D Innovations logo" class="brand__logo" width="120" height="58" />
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="index.html#home" class="nav__link">Home</a>
+        <a href="customer.html" class="nav__link">Customer Portal</a>
+        <a href="partner.html" class="nav__link">Partner Portal</a>
+        <a href="admin.html" class="nav__link nav__link--active">Admin</a>
+      </nav>
+      <div class="nav__actions">
+        <div class="theme-picker">
+          <button class="theme-picker__trigger" id="themePickerTrigger" aria-label="Choose theme" aria-expanded="false" aria-haspopup="true">
+            <span class="theme-picker__swatch"></span>
+            <svg class="theme-picker__chevron" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M48 96l80 80 80-80"/></svg>
+          </button>
+          <div class="theme-picker__dropdown" id="themePickerDropdown" role="listbox" aria-label="Select theme">
+            <button class="theme-option" data-theme="ignition" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#ed7d31"></span><span class="theme-option__label">Ignition</span></button>
+            <button class="theme-option" data-theme="hydrogen" role="option" aria-selected="true"><span class="theme-option__dot" style="--dot:#22d3ee"></span><span class="theme-option__label">Hydrogen</span></button>
+            <button class="theme-option" data-theme="eco" role="option" aria-selected="false"><span class="theme-option__dot" style="--dot:#22c55e"></span><span class="theme-option__label">Eco</span></button>
+            <div class="theme-picker__divider"></div>
+            <div class="theme-picker__mode"><span>Dark mode</span><button class="theme-picker__toggle" id="themeModeToggle" role="switch" aria-checked="false" aria-label="Toggle dark mode"><span class="theme-picker__toggle-knob"></span></button></div>
+          </div>
+        </div>
+        <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"><path d="M40 128h176M40 64h176M40 192h176"/></g></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="page-hero page-hero--partner">
+      <div class="page-hero__bg" aria-hidden="true">
+        <img src="assets/About%20Us%20Impeller%20light.PNG" alt="" class="page-hero__img" />
+        <div class="page-hero__overlay"></div>
+      </div>
+      <div class="page-hero__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Bhautik 3D Internal</p>
+        <h1 class="page-hero__title">Admin Command Center</h1>
+        <p class="page-hero__lede">Manage RFQs, partner bids, customer quotes, document sanitization, and project communications from one control view.</p>
+      </div>
+    </section>
+
+    <section class="section partner-page" id="admin-page">
+      <div id="adminGateMsg" class="contact-panel" style="max-width:720px;margin:0 auto;display:none;">
+        <span class="section__kicker">Restricted</span>
+        <h2 class="portal-card__title">Admin Login Required</h2>
+        <p class="contact-panel__lead">Please log in from the Partner Portal admin access section.</p>
+        <div class="form-actions"><a class="btn btn--primary" href="partner.html#admin-access">Go to Admin Login</a></div>
+      </div>
+
+      <div class="portal-app" id="adminApp">
+        <aside class="portal-sidebar portal-sidebar--admin">
+          <div class="portal-sidebar__title">Admin Command Center</div>
+          <button class="portal-nav__item is-active" data-aview="master">Project Master List</button>
+          <button class="portal-nav__item" data-aview="bids">Bidding &amp; Margin</button>
+          <button class="portal-nav__item" data-aview="sanitize">Sanitization Vault</button>
+          <button class="portal-nav__item" data-aview="messages">Dual-Channel Messages</button>
+          <button class="portal-nav__item" data-aview="customers">Customer Network</button>
+          <button class="portal-nav__item" data-aview="partners">Partner Network</button>
+          <div class="portal-sidebar__spacer"></div>
+          <div class="portal-sidebar__user" id="adminUserLabel"></div>
+          <button class="btn btn--ghost btn--sm" id="adminLogout">Logout Admin</button>
+        </aside>
+        <div class="portal-main">
+          <div class="portal-view is-active" id="aview-master">
+            <div class="portal-view__head"><div><span class="section__kicker">Project Master List</span><h2 class="portal-card__title">All Projects</h2></div></div>
+            <div class="admin-subgrid">
+              <div class="portal-section">
+                <h3 class="portal-section__title">Add / Push RFQ to Partners</h3>
+                <form class="contact-form compact-form" id="adminProjectForm">
+                  <div class="form-grid">
+                    <label class="field"><span>Project Title *</span><input id="ap_title" required /></label>
+                    <label class="field"><span>Process *</span><select id="ap_process" required><option value="">Select</option><option>CNC Machining</option><option>Sheet Metal</option><option>Casting/Molding</option><option>Metal 3D Printing/LPBF</option><option>Surface Finish</option><option>Sub-Assembly</option></select></label>
+                    <label class="field"><span>Material</span><input id="ap_material" /></label>
+                    <label class="field"><span>Quantity</span><input id="ap_qty" /></label>
+                    <label class="field"><span>Target Date</span><input id="ap_date" type="date" /></label>
+                    <label class="field"><span>Customer Ref (masked)</span><input id="ap_customer" placeholder="e.g. CUST-014" /></label>
+                  </div>
+                  <label class="field"><span>Scope / Notes</span><textarea id="ap_scope" rows="2"></textarea></label>
+                  <p class="form-note" id="apNote" role="status" aria-live="polite"></p>
+                  <div class="form-actions"><button type="submit" class="btn btn--primary btn--sm">Add Project / RFQ</button></div>
+                </form>
+              </div>
+              <div class="portal-section">
+                <h3 class="portal-section__title">Master Projects</h3>
+                <div id="adminProjectList" class="project-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="portal-view" id="aview-bids">
+            <div class="portal-view__head"><div><span class="section__kicker">Quoting &amp; Commercials</span><h2 class="portal-card__title">Bid Comparison &amp; Margin</h2></div></div>
+            <div class="portal-section">
+              <label class="field field--inline"><span>Select Project</span><select id="adminBidProject"></select></label>
+              <div class="table-wrap"><table class="data-table"><thead><tr><th>Partner</th><th>Unit Price</th><th>Tooling/NRE</th><th>Lead Time</th><th>Notes</th><th>Action</th></tr></thead><tbody id="adminBidTable"></tbody></table></div>
+            </div>
+            <div class="portal-section margin-box">
+              <h3 class="portal-section__title">Margin Calculator</h3>
+              <div class="form-grid">
+                <label class="field"><span>Selected Partner Cost (base)</span><input id="margin_base" type="number" min="0" step="0.01" placeholder="0" /></label>
+                <label class="field"><span>Markup % / Eng. Fee</span><input id="margin_pct" type="number" min="0" step="0.01" placeholder="15" /></label>
+                <label class="field"><span>Customer Quote</span><input id="margin_out" readonly placeholder="Calculated" /></label>
+              </div>
+              <div class="form-actions"><button class="btn btn--primary btn--sm" id="calcMarginBtn" type="button">Generate Customer Quote</button><button class="btn btn--ghost btn--sm" id="publishQuoteBtn" type="button">Publish Quote to Customer</button></div>
+              <p class="form-note" id="marginNote" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="portal-view" id="aview-sanitize">
+            <div class="portal-view__head"><div><span class="section__kicker">Document Sanitization Vault</span><h2 class="portal-card__title">Pending Review / Quarantine</h2></div></div>
+            <p class="muted-note">Partner uploads land here before customer visibility. Approve, reject, or mark as replaced by Bhautik-branded document.</p>
+            <div id="adminSanitizeList" class="project-list"></div>
+          </div>
+
+          <div class="portal-view" id="aview-messages">
+            <div class="portal-view__head"><div><span class="section__kicker">Dual-Channel Communication Hub</span><h2 class="portal-card__title">Project Messages</h2></div></div>
+            <label class="field field--inline"><span>Project</span><select id="adminMsgProject"></select></label>
+            <div class="dual-msg">
+              <div class="msg-channel msg-channel--customer">
+                <div class="msg-channel__head">Tab 1 — Customer Thread (Blue)</div>
+                <div class="msg-thread" id="adminCustomerThread"></div>
+                <form class="msg-compose" id="adminCustomerMsgForm"><input id="adminCustomerMsgInput" placeholder="Message to customer..." /><button class="btn btn--sm btn--primary" type="submit">Send</button></form>
+              </div>
+              <div class="msg-channel msg-channel--partner">
+                <div class="msg-channel__head">Tab 2 — Partner Thread (Amber)</div>
+                <div class="msg-thread" id="adminPartnerThread"></div>
+                <form class="msg-compose" id="adminPartnerMsgForm"><input id="adminPartnerMsgInput" placeholder="Message to partner..." /><button class="btn btn--sm btn--primary" type="submit">Send</button></form>
+              </div>
+            </div>
+            <div class="portal-section">
+              <h3 class="portal-section__title">Milestone Gatekeeping / Revision Lock</h3>
+              <div class="form-actions">
+                <button class="btn btn--ghost btn--sm" id="gatePublishBtn" type="button">Publish Latest Status to Customer</button>
+                <button class="btn btn--ghost btn--sm" id="freezeBtn" type="button">Freeze Production (Rev change)</button>
+                <button class="btn btn--ghost btn--sm" id="unfreezeBtn" type="button">Mark Rev Acknowledged / Resume</button>
+              </div>
+              <p class="form-note" id="gateNote" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="portal-view" id="aview-customers">
+            <div class="portal-view__head"><div><span class="section__kicker">Customer Network</span><h2 class="portal-card__title">Registered Customers</h2></div></div>
+            <div id="adminCustomerList" class="project-list"></div>
+          </div>
+
+          <div class="portal-view" id="aview-partners">
+            <div class="portal-view__head"><div><span class="section__kicker">Partner Network</span><h2 class="portal-card__title">Registered Partners</h2></div></div>
+            <div id="adminPartnerList" class="project-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer__bottom"><p>&copy; <span id="year">2026</span> Bhautik 3D Innovations. All rights reserved.</p><p><a href="index.html#home">Back to Home</a></p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

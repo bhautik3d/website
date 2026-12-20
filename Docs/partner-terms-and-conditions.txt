@@ -1,0 +1,157 @@
+================================================================================
+TERMS AND CONDITIONS FOR MANUFACTURING PARTNERS
+BHAUTIK 3D INNOVATIONS (MANUFACTURING-AS-A-SERVICE PLATFORM)
+================================================================================
+Last Updated: December 20, 2026
+
+IMPORTANT: PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY BEFORE REGISTERING,
+BIDDING ON PROJECTS, OR ACCEPTING PURCHASE ORDERS.
+
+By creating a Partner Account, submitting capability details, bidding on open
+projects, or accepting a Purchase Order ("PO") through the Bhautik 3D
+Innovations Partner Portal (the "Platform"), you ("Partner", "Supplier", "You")
+agree to be bound by these Terms and Conditions ("Terms") with Bhautik 3D
+Innovations ("Company", "We", "Us").
+
+--------------------------------------------------------------------------------
+1. RELATIONSHIP OF PARTIES
+--------------------------------------------------------------------------------
+1.1 You act as an independent contractor and vendor to Bhautik 3D Innovations.
+Nothing in these Terms creates an employer-employee relationship, joint venture,
+partnership, or agency between you and us.
+1.2 You have no authority to bind Bhautik 3D Innovations or make any
+representations on our behalf to any third party.
+
+--------------------------------------------------------------------------------
+2. PARTNER ONBOARDING, CAPABILITIES & AUDITS
+--------------------------------------------------------------------------------
+2.1 Accurate Disclosure: You must provide accurate and verifiable business
+details (legal entity name, GSTIN, workshop address, bank details, ISO/AS9100
+or other certifications) and machine capabilities (axes, bed sizes, achievable
+tolerances, materials handled, and current capacity).
+2.2 Verification Rights: We reserve the right to audit your facility, verify
+certifications, downgrade your tier, suspend bidding access, or lock specific
+manufacturing categories if your stated capabilities do not match actual
+performance.
+
+--------------------------------------------------------------------------------
+3. CONFIDENTIALITY, IP PROTECTION & WATERMARKED FILES
+--------------------------------------------------------------------------------
+3.1 Strict Confidentiality: All project scopes, CAD models (.STEP, .IGES, .STL),
+2D drawings (.PDF), BOMs, and technical discussions provided via the Platform
+are strictly confidential proprietary information of Bhautik 3D Innovations
+and/or its end-customers.
+3.2 Non-Use & Deletion: You may use technical files solely for preparing a bid
+or fulfilling an awarded PO. You shall not reverse-engineer, share with
+unauthorized third parties, upload to public AI/cloud tools, or retain copies
+after project completion or bid rejection. You must permanently delete project
+files within fifteen (15) days upon our written request.
+3.3 Watermarking: You acknowledge that drawings provided to you may carry
+dynamic watermarks tied to your Partner ID. Any unauthorized leak or misuse
+will result in immediate termination and legal action for damages.
+3.4 Ownership of Deliverables: All custom parts, tooling paid for by us, and
+project-specific inspection records produced under a PO are the exclusive
+property of Bhautik 3D Innovations (or its designated end-customer).
+
+--------------------------------------------------------------------------------
+4. STRICT NON-CIRCUMVENTION & NON-SOLICITATION
+--------------------------------------------------------------------------------
+4.1 Blind Routing: You acknowledge that our end-customer relationships are our
+core business asset.
+4.2 No Direct Contact: You shall NOT attempt to identify, trace, contact,
+solicit, quote directly to, or accept direct orders from any end-customer
+whose project was introduced through Bhautik 3D Innovations.
+4.3 Non-Circumvention Period: This restriction applies during the term of your
+account and for twenty-four (24) months following the completion of your last
+PO with us.
+4.4 Zero Branding Leakage: Unless expressly instructed in writing, you MUST NOT
+include your company name, logo, phone number, GST invoice, business cards,
+brochures, or workshop signage in/on any physical shipment, packing box,
+shop-floor photo, Material Test Certificate (MTC), or inspection report.
+
+--------------------------------------------------------------------------------
+5. BIDDING, PURCHASE ORDERS & SUBCONTRACTING
+--------------------------------------------------------------------------------
+5.1 Binding Bids: All bids submitted via the Platform (unit price, tooling/NRE,
+lead time) must be firm, accurate, and valid for at least fifteen (15) days.
+5.2 Acceptance: Award of a PO through the Platform constitutes a binding
+manufacturing contract. You must accept or decline an awarded PO within
+twenty-four (24) hours.
+5.3 No Unauthorized Subcontracting: You may NOT subcontract, outsource, or
+transfer any part of an awarded PO to another workshop or third party without
+our prior written approval via the Platform.
+
+--------------------------------------------------------------------------------
+6. QUALITY ASSURANCE, MILESTONES & DOCUMENTATION
+--------------------------------------------------------------------------------
+6.1 Standard Compliance: All parts must be manufactured strictly in accordance
+with the latest acknowledged drawing revision, material grade, finish, and
+tolerance standard (e.g., IS-2102, ISO 2768, SAE).
+6.2 Revision Freeze: If a drawing revision (e.g., Rev B) is issued, you must
+immediately pause work on the prior revision and formally acknowledge the new
+revision in the Platform before resuming manufacturing.
+6.3 Mandatory Progress Updates: You agree to update project milestones honestly
+and promptly via the Platform (PO Accepted -> Raw Material Sourced ->
+Machining/Build in Progress -> CTQ/Quality Inspection -> Dispatched).
+6.4 Inspection Evidence: Prior to dispatch, you must upload clear, unbranded
+Material Test Certificates (MTC), Critical-to-Quality (CTQ) dimensional
+inspection reports, and progress photos as required. You may not dispatch goods
+until approved by our Admin/Engineering team.
+
+--------------------------------------------------------------------------------
+7. REJECTIONS, REWORK & ON-TIME DELIVERY
+--------------------------------------------------------------------------------
+7.1 On-Time Delivery: Time is of the essence for all awarded POs. If you
+anticipate any delay, you must notify our team via the Platform chat at least
+seventy-two (72) hours before the committed ship date.
+7.2 Non-Conforming Parts: Parts failing CTQ inspection or deviating from
+specifications may be rejected. You shall, at your sole cost and expense,
+promptly rework or remake rejected parts on priority, or issue a full credit/
+refund for the rejected quantity plus applicable freight costs.
+7.3 Late Delivery & Termination: Repeated missed deadlines or quality failures
+may negatively impact your internal Partner Scorecard and give us the right to
+cancel the PO, reassign the job to another Partner, and deduct reasonable
+re-procurement costs from pending payables.
+
+--------------------------------------------------------------------------------
+8. INVOICING, GST & PAYMENT TERMS
+--------------------------------------------------------------------------------
+8.1 Invoices must be raised strictly against the issued Bhautik 3D Innovations
+PO, quoting the correct PO number, Project ID, HSN/SAC code, and GSTIN.
+8.2 Payment Terms: Standard partner payment terms are Net-30 days (or as stated
+on the PO) from the date of satisfactory goods receipt, verification of CTQ
+reports, and receipt of a compliant GST tax invoice.
+8.3 TDS & Compliance: All payments are subject to applicable Tax Deducted at
+Source (TDS) under the Income Tax Act, 1961.
+
+--------------------------------------------------------------------------------
+9. INDEMNIFICATION & LIABILITY
+--------------------------------------------------------------------------------
+9.1 You agree to indemnify, defend, and hold harmless Bhautik 3D Innovations
+from any claims, losses, damages, fines, or legal expenses arising from:
+   (a) breach of confidentiality, IP, or non-circumvention obligations;
+   (b) defective workmanship or failure to meet agreed specifications;
+   (c) violation of applicable labor, safety, environmental, or tax laws at
+       your facility; or
+   (d) infringement of third-party IP caused by your manufacturing methods.
+
+--------------------------------------------------------------------------------
+10. SUSPENSION & TERMINATION
+--------------------------------------------------------------------------------
+10.1 We may suspend or terminate your Partner Account immediately upon notice
+for any breach of Confidentiality, Non-Circumvention, zero-branding rules,
+unauthorized subcontracting, or fraudulent documentation.
+10.2 Confidentiality, Non-Circumvention, IP, Indemnification, and Dispute
+Resolution clauses survive termination of your account.
+
+--------------------------------------------------------------------------------
+11. GOVERNING LAW & DISPUTE RESOLUTION
+--------------------------------------------------------------------------------
+11.1 These Terms shall be governed by and construed in accordance with the laws
+of India.
+11.2 Any dispute arising out of these Terms shall first be attempted to be
+resolved amicably within thirty (30) days. Failing which, it shall be referred
+to the exclusive jurisdiction of the competent courts in Chennai, Tamil Nadu,
+India (or settled by arbitration under the Arbitration and Conciliation Act,
+1996, with the seat of arbitration in Chennai).
+================================================================================
