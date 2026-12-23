@@ -2,3 +2,13 @@
 node_modules/
 .netlify/
 .env
+
+# Local backups, design docs and Office temp files (not needed to deploy)
+*.zip
+*.rtf
+*.docx
+~$*
+
+# Unused large assets (site uses mount-story-anim-web.mp4 and ha-le-drone-real.jpg)
+assets/Mount-story-anim.mp4
+assets/ha-le-drone-real.png
